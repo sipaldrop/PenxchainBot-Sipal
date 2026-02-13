@@ -25,7 +25,7 @@
 ## Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/sipaldrop/PenxchainBot-Sipal
 cd PenxchainBot-Sipal
 npm install
 ```
