@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Account1",
+    "token": "YOUR_JWT_TOKEN_HERE",
+    "proxy": ""
+  },
+    {
+    "name": "Account1",
+    "token": "YOUR_JWT_TOKEN_HERE",
+    "proxy": ""
+  }
+]

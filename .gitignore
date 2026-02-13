@@ -1,0 +1,11 @@
+node_modules/
+.env
+accounts.json
+wallet.json
+tokens.json
+database.json
+session/
+*.log
+device_fingerprints.json
+*.har
+config.json
